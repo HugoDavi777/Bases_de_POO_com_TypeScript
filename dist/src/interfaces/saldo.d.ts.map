@@ -1,0 +1,1 @@
+{"version":3,"file":"saldo.d.ts","sourceRoot":"","sources":["../../../src/interfaces/saldo.ts"],"names":[],"mappings":"AAAC,MAAM,WAAW,KAAK;IACnB,KAAK,EAAE,MAAM,CAAC;IACd,SAAS,CAAC,KAAK,EAAE,MAAM,GAAG,IAAI,CAAA;IAC9B,KAAK,CAAC,KAAK,EAAE,MAAM,GAAG,IAAI,CAAA;CAC7B"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"pessoa.d.ts","sourceRoot":"","sources":["../../../src/classes/pessoa.ts"],"names":[],"mappings":"AAAA,qBAAa,MAAM;IAEJ,IAAI,EAAE,MAAM;IACZ,QAAQ,EAAE,MAAM;IAChB,QAAQ,EAAE,MAAM;gBAFhB,IAAI,EAAE,MAAM,EACZ,QAAQ,EAAE,MAAM,EAChB,QAAQ,EAAE,MAAM;CAG9B"}
